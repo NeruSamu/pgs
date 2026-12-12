@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+  pgs map -- a Leaflet map in a WebView child view, talking to the payload
+  through the PGS bridge (MapBridge.java). Local leaflet.js/css, local tiles;
+  nothing here is a network request.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src https://nominatim.openstreetmap.org; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>map</title>
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="map.css?v=9">
+</head>
+<body>
+<div id="map"></div>
+<!-- Shared gradients for the POI icon set (map.js markers + filter chips
+     reference these document-wide, so the ids live exactly once here). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="pgsGradGym" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#FFE600" stop-opacity="0.8"/>
+<stop offset="100%" stop-color="#FF7700" stop-opacity="0.9"/>
+</linearGradient>
+<radialGradient id="pgsGradEgg" cx="35%" cy="30%" r="70%">
+<stop offset="0%" stop-color="#FFAABB"/>
+<stop offset="50%" stop-color="#EE4466"/>
+<stop offset="100%" stop-color="#880022"/>
+</radialGradient>
+<linearGradient id="pgsGradPower" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#FF00CC" stop-opacity="0.9"/>
+<stop offset="85%" stop-color="#FF33AA" stop-opacity="0.8"/>
+<stop offset="100%" stop-color="#CC00FF" stop-opacity="1"/>
+</linearGradient>
+</defs>
+</svg>
+<div id="search-box">
+  <input id="search-input" type="text" placeholder="Search coordinates or place..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+  <button id="search-clear" title="clear" class="hidden">&#10005;</button>
+</div>
+<div id="search-results" class="hidden"></div>
+<div id="layer-bar">
+  <button id="chip-stop" class="chip" title="toggle stops">Stops</button>
+  <button id="chip-gym" class="chip" title="toggle gyms">Gyms</button>
+  <button id="chip-raid" class="chip" title="toggle raids">Raids</button>
+  <button id="chip-power" class="chip" title="toggle power spots">Power</button>
+</div>
+<div id="bottomright">
+  <button id="btn-home" title="recenter">&#9737;</button>
+  <button id="btn-close" title="close">&#10005;</button>
+</div>
+<div id="toast"></div>
+<script src="leaflet.js"></script>
+<script src="map.js?v=13"></script>
+</body>
+</html>

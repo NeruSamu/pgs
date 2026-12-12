@@ -1,0 +1,273 @@
+/* pgs map -- same dark, high-contrast language as the in-game rail modals */
+html, body { margin:0; padding:0; height:100%; background:#111; }
+#map { position:absolute; inset:0; background:#111; }
+
+/* The controls are pointer-events:none with auto on the buttons: a fat-fingered
+   drag starting on the bar must not fall through and drag the game underneath. */
+/* Search bar */
+#search-box {
+  position:fixed; top:42px; left:12px; right:12px; max-width:440px; margin:0 auto;
+  z-index:1000; display:flex; align-items:center;
+  background:rgba(20,24,33,.94); border:1px solid #3e4858; border-radius:24px;
+  box-shadow:0 4px 16px rgba(0,0,0,.5); padding:0 6px 0 14px;
+}
+#search-input {
+  flex:1; height:44px; background:transparent; border:none; outline:none;
+  color:#f8fafc; font:500 14px/1.2 -apple-system,'Segoe UI',Roboto,sans-serif;
+}
+#search-input::placeholder { color:#64748b; }
+#search-clear {
+  width:32px; height:32px; border:none; background:transparent;
+  color:#94a3b8; font-size:14px; border-radius:16px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+}
+#search-clear:active { background:rgba(255,255,255,.1); }
+.hidden { display:none !important; }
+
+/* Place-search hits: same dark pill as the box it hangs under. */
+#search-results {
+  position:fixed; top:92px; left:12px; right:12px; max-width:440px; margin:0 auto;
+  z-index:1000; padding:4px; overflow:hidden;
+  background:rgba(20,24,33,.94); border:1px solid #3e4858; border-radius:18px;
+  box-shadow:0 4px 16px rgba(0,0,0,.5);
+}
+.search-result {
+  padding:10px 12px; border-radius:14px; cursor:pointer; touch-action:manipulation;
+  user-select:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  color:#f8fafc; font:500 13px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif;
+}
+.search-result:active { background:rgba(56,189,248,.2); }
+
+#bottomright { position:fixed; bottom:24px; right:12px; z-index:1000; pointer-events:none; }
+#bottomright button {
+  pointer-events:auto;
+  display:block; margin:6px 0;
+  min-width:48px; min-height:48px; padding:0 10px;
+  font-size:22px; line-height:1; color:#eee;
+  background:rgba(20,20,20,.85); border:1px solid #444; border-radius:10px;
+}
+#bottomright button:active { transform: scale(0.95); }
+
+/* Landmark layer chips: one per type, bottom-left. Tapping toggles the whole
+   layer; .off dims the chip while its layer is detached. */
+#layer-bar {
+  position:fixed; left:12px; bottom:24px; z-index:1000;
+  display:flex; gap:6px; pointer-events:none;
+}
+.chip {
+  pointer-events:auto;
+  min-width:40px; min-height:40px; padding:0;
+  font:600 13px/1 -apple-system,'Segoe UI',Roboto,sans-serif; color:#e2e8f0;
+  background:rgba(20,24,33,.92); border:1px solid #38bdf8; border-radius:20px;
+  cursor:pointer; touch-action:manipulation; user-select:none;
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.chip-icon { display:inline-flex; width:20px; height:20px; }
+.chip-icon svg { display:block; width:20px; height:20px; }
+.chip:active { transform: scale(0.95); }
+.chip.off { opacity:.45; border-color:#475569; color:#94a3b8; }
+
+/* Leaflet divIcon wrappers carry no box of their own. */
+.poi-marker { background:none; border:none; }
+.player-marker { background:none; border:none; }
+.player-marker svg { display:block; }
+.poi-stop svg, .poi-power svg { display:block; width:100%; height:100%; }
+
+/* Gym art in a team-color ring: the SVG stadium itself is team-neutral, so
+ * the ring (inline --team off the radar's team) carries the Mystic/Valor /
+ * Instinct/Neutral signal the old circleMarker ring used to. */
+.poi-gym-ring {
+  width:38px; height:38px; border-radius:50%;
+  border:2px solid var(--team, #94a3b8);
+  box-sizing:border-box; background:rgba(10,12,18,.55);
+}
+.poi-gym-ring svg { display:block; width:100%; height:100%; }
+
+/* Raid / Max Battle marker: a tiny boss sprite (or tier tag) above the
+ * landmark art. Fixed iconSize [44, 58] anchored on the art centre, so the
+ * sprite never shifts the point; details live in the tap dialog. */
+.poi-boss { width:44px; display:flex; flex-direction:column; align-items:center; }
+.boss-top { height:24px; display:flex; align-items:flex-end; justify-content:center; }
+.boss-mini {
+  display:block; width:24px; height:24px;
+  filter:drop-shadow(0 1px 2px rgba(0,0,0,.7));
+}
+.boss-tag {
+  padding:1px 5px; border-radius:8px; white-space:nowrap;
+  font:700 10px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif; color:#fff;
+  background:rgba(124,58,237,.92); border:1px solid #c4b5fd;
+  box-shadow:0 1px 3px rgba(0,0,0,.5);
+}
+.boss-tag-egg { background:rgba(190,24,93,.92); border-color:#f9a8d4; }
+.poi-boss-art { margin-top:2px; }
+.poi-boss-art svg {
+  display:block; width:32px; height:32px;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.6));
+}
+/* Gym defender count under the marker ("4/6"): white on a dark outline so it
+ * stays readable over both light tiles and the marker art. */
+.def-n {
+  margin:1px auto 0; text-align:center; white-space:nowrap;
+  font:700 11px/1.2 -apple-system,'Segoe UI',Roboto,sans-serif; color:#fff;
+  text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
+}
+
+/* Landmark pin label above the coordinates (e.g. "Gym · Valor · T5 Mewtwo"). */
+.pin-label {
+  font:600 13px/1.3 -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color:#e2e8f0; margin-bottom:2px;
+}
+
+/* Custom SVG pin marker */
+.pgs-pin { background:none; border:none; }
+.pgs-pin svg {
+  display:block;
+  transform-origin: 15px 42px;
+  animation: pin-drop 0.18s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@keyframes pin-drop {
+  0% { transform: translateY(-18px) scale(1.15); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+/* Leaflet popup dark theme */
+.leaflet-popup-content-wrapper {
+  background: rgba(22, 24, 29, 0.96) !important;
+  color: #fff !important;
+  border: 1px solid #3b4252 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6) !important;
+  padding: 0 !important;
+}
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+.leaflet-popup-tip {
+  background: rgba(22, 24, 29, 0.96) !important;
+  border: 1px solid #3b4252 !important;
+  box-shadow: none !important;
+}
+
+/* Nearby chooser: a short ranked list when several markers overlap a tap. */
+.poi-chooser { min-width:170px; max-width:250px; padding:6px 4px; }
+.chooser-title {
+  font:700 11px/1.2 -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color:#94a3b8; padding:2px 10px 6px; text-align:center;
+}
+.chooser-row {
+  padding:8px 10px; border-radius:8px; cursor:pointer; touch-action:manipulation;
+  user-select:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  font:500 12px/1.3 -apple-system, 'Segoe UI', Roboto, sans-serif; color:#f8fafc;
+}
+.chooser-row:active { background:rgba(56,189,248,.2); }
+
+/* Raid / Max Battle block at the top of the pin dialog: boss sprite beside
+ * species, battle kind + tier and the live countdown (#pin-cd). */
+.pin-boss {
+  display:flex; align-items:center; gap:10px;
+  padding-bottom:8px; margin-bottom:8px; border-bottom:1px solid #2f3644;
+}
+.pin-boss-sprite { display:block; width:56px; height:56px; flex:none; }
+.pin-boss-text { min-width:0; text-align:left; }
+.pin-boss-name {
+  font:700 16px/1.25 -apple-system,'Segoe UI',Roboto,sans-serif; color:#f8fafc;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.pin-boss-tier {
+  font:600 12px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif; color:#c4b5fd;
+}
+.pin-boss-time {
+  font:500 12px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif; color:#cbd5e1;
+  margin-top:2px;
+}
+#pin-cd { font-weight:700; color:#fef08a; }
+.pin-boss-lobby {
+  font:600 12px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif; color:#fef08a;
+  margin-top:1px;
+}
+
+/* Pin dialog box */
+.pin-dialog {
+  min-width: 230px;
+  max-width: 280px;
+  padding: 10px 12px 12px;
+  box-sizing: border-box;
+}
+.pin-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.pin-coords {
+  font: 600 15px/1.2 -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #f8fafc;
+  letter-spacing: 0.2px;
+  user-select: text;
+}
+.pin-meta {
+  font: 500 12px/1.3 -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #94a3b8;
+  margin-top: 3px;
+}
+.pin-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: stretch;
+}
+.pin-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  min-height: 40px;
+  padding: 0 6px;
+  font: 600 13px/1 -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #eee;
+  background: #232833;
+  border: 1px solid #3f4756;
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+.pin-btn:active {
+  transform: scale(0.96);
+}
+.pin-btn-fav {
+  border-color: #64748b;
+  color: #e2e8f0;
+}
+.pin-btn-fav.faved {
+  background: rgba(255, 215, 64, 0.18);
+  border-color: #ffd740;
+  color: #ffd740;
+}
+.pin-btn-walk {
+  border-color: #38bdf8;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+}
+.pin-btn-tp {
+  border-color: #f87171;
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.1);
+}
+.pin-btn-tp.armed {
+  background: #ef4444;
+  border-color: #fca5a5;
+  color: #fff;
+}
+
+#toast {
+  position:fixed; bottom:96px; left:50%; transform:translateX(-50%);
+  z-index:1002; max-width:80%;
+  padding:10px 14px; border-radius:8px;
+  background:rgba(0,0,0,.85); color:#fff;
+  font:500 14px/1.3 -apple-system,'Segoe UI',Roboto,sans-serif;
+  opacity:0; transition:opacity .25s; pointer-events:none; text-align:center;
+}
+#toast.show { opacity:1; }
+
+/* Leaflet attribution: keep (policy), make unobtrusive */
+.leaflet-control-attribution { background:rgba(255,255,255,.5) !important; font-size:9px !important; }

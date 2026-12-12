@@ -1,0 +1,526 @@
+<linker>
+  <assembly fullname="GuiFrameworkCommon, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Platform.GuiFrameworkCommon.LetterSpacer" preserve="all" />
+  </assembly>
+  <assembly fullname="holo-game, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AddressableAssets.AdventureEffectMapFx.AdventureEffectMapFx" preserve="all" />
+    <type fullname="CameraFacingBillboard" preserve="all" />
+    <type fullname="CameraFacingBillboardWithConstraints" preserve="all" />
+    <type fullname="CommDayFakeMoonController" preserve="all" />
+    <type fullname="CustomAttackAnimOverrideConfig" preserve="all" />
+    <type fullname="EggShell" preserve="all" />
+    <type fullname="EncounterParticleSystem" preserve="all" />
+    <type fullname="FixedPivotParticles" preserve="all" />
+    <type fullname="GiftBox" preserve="all" />
+    <type fullname="HorizonAsset" preserve="all" />
+    <type fullname="IncenseAssets" preserve="all" />
+    <type fullname="MapPokemonSpawnFxData" preserve="all" />
+    <type fullname="MapThemeMaterialData" preserve="all" />
+    <type fullname="MasterBallQuestRewardCutsceneCamera" preserve="all" />
+    <type fullname="NaturalArtPokemonSequenceConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Animation.GenericRotationAnimatorSpeedSetter" preserve="all" />
+    <type fullname="Niantic.Holoholo.Arena.ArenaEffectManager" preserve="all" />
+    <type fullname="Niantic.Holoholo.Arena.ArenaModel" preserve="all" />
+    <type fullname="Niantic.Holoholo.ARPhoto.Iris.AreaEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.ARPhoto.Iris.ARFlyingGuideWind" preserve="all" />
+    <type fullname="Niantic.Holoholo.ARPhoto.Iris.IndividualEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.ARStickerCollection" preserve="all" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.Placement.PokemonPhotoSpawnConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.Placement.PokemonPhotoSpawnRuleTier" preserve="all" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.Placement.SpawnRuleRestrictionGroundState" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.Character.HoloCharacter" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.Character.MegaYAdvFxBaseDetailRenderer" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.Character.PokemonLookAt" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.Character.PokemonMaterialLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.RaidLevelBackgroundGradientConfigAsset" preserve="all" />
+    <type fullname="Niantic.Holoholo.Assets.StringLightColorSetter" preserve="all" />
+    <type fullname="Niantic.Holoholo.Battle.ArenaVFXController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Beluga.MysteryBoxStage" preserve="all" />
+    <type fullname="Niantic.Holoholo.Bread.BreadCinematicAnimatedEvent" preserve="all" />
+    <type fullname="Niantic.Holoholo.Bread.BreadStationVisualsController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Bread.EternamaxEncounter" preserve="all" />
+    <type fullname="Niantic.Holoholo.CameraRig.CameraBillboard" preserve="all" />
+    <type fullname="Niantic.Holoholo.Cameras.MatchCameraYRotation" preserve="all" />
+    <type fullname="Niantic.Holoholo.CatchCard.DefaultCatchCard" preserve="all" />
+    <type fullname="Niantic.Holoholo.Contests.EnterContestSceneController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Cutscenes.FusedTempEvoCutsceneFx" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.AnimatedEncounterParkScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.AnimationTriggerData" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.BreadEncounterParkScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CityConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CombatParkScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.Coordinated2RaidEncounter" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CoordinatedRaidEncounter" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CoordinatedRaidParkScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CoordinatedRaiseDevicePromptView" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.DynamicEncounterScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterCustomSceneLightSetup" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterDecorator" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterEffectContainer" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterParkScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPokemonMovementNode" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPokemonValues" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterProp" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPropConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.LandCoverConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.LandCoverSpawnPoolConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.MasterBallThrowCutscene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.MoistureConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.MoistureSpawnPoolConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.ParkSceneDataConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.SetPropShadows" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.AnimatedMaterialParameters" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.HyperTrainingBackgroundFX" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.ParticleMoveToTarget" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.ParticlePositionLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PokemonAttackFx" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PokemonParticleSystem" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PokemonPositionLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PokemonRotationLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PooledParticleSystem" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.PosRotBasedOn2Points" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.RotateOverTime" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.TargetLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.TransformPositionLerp" preserve="all" />
+    <type fullname="Niantic.Holoholo.FX.WormholeScroll" preserve="all" />
+    <type fullname="Niantic.Holoholo.Gym.GymBattleIntroGuiController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Gym.RaidEgg" preserve="all" />
+    <type fullname="Niantic.Holoholo.Gym.StadiumProps" preserve="all" />
+    <type fullname="Niantic.Holoholo.Incident.Balloon.IncidentBalloonAsset" preserve="all" />
+    <type fullname="Niantic.Holoholo.Items.Incense" preserve="all" />
+    <type fullname="Niantic.Holoholo.Items.MapPokestopColorsEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.Items.TroyDiskEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.IncenseMapPokemon" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.IncidentPokestopStyleConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapEdgeDecorationBuilder" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapObjectPosition" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPaletteData" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPlaceThemeConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPokemonFog" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPokemonFogTintPalette" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPokemonRing" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapPokemonRingTintPalette" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MapTileDecoration" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.MoonDecorator" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.Skydome" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.SkyEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapColorProfile" preserve="all" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtPokemonBehavior" preserve="all" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtScene" preserve="all" />
+    <type fullname="Niantic.Holoholo.NaturalArtBatchTestConfiguration" preserve="all" />
+    <type fullname="Niantic.Holoholo.NaturalArtBatchTestPokemonPoolConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.ParticleDestroy" preserve="all" />
+    <type fullname="Niantic.Holoholo.Player.ProximityTrigger" preserve="all" />
+    <type fullname="Niantic.Holoholo.Quests.MasterBallQuestRewardCutscene" preserve="all" />
+    <type fullname="Niantic.Holoholo.Quests.MasterBallRewardCutsceneContainerController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Raid.CoordinatedRaidShield" preserve="all" />
+    <type fullname="Niantic.Holoholo.RaidBoss.RaidBossConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Referral.EnterReferralCodePage" preserve="all" />
+    <type fullname="Niantic.Holoholo.Referral.ReferralEntryGuiController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Referral.ReferralWelcomePage" preserve="all" />
+    <type fullname="Niantic.Holoholo.ScreenShare.CroppedScreenshotCapturer" preserve="all" />
+    <type fullname="Niantic.Holoholo.Services.LureAssets" preserve="all" />
+    <type fullname="Niantic.Holoholo.Settings.SettingsElements" preserve="all" />
+    <type fullname="Niantic.Holoholo.Sleep.SleepRewardPokemonConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Sponsored.SponsoredGift.SponsoredGiftStage" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Conversations.NpcConvoOverrideConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.FlashlightConfigData" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.HelpShiftGuiSection" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.ImageWithModifiableMaterial" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Items.ItemTipHologram" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpCoinFlip" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpCoinFlipCallback" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpRewardsScreen" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpSummaryScreen" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpV3GuiController" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Pokemon.MoveAdventureEffectActivationCutsceneEnvironment" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Pokemon.MoveAdventureEffectActivationMapIconVfx" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PokemonCandyColorData" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PokemonMegaCandyData" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PokemonTypeBackgroundVisuals" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.RewardGroup" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.RewardWidget" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.SettingsGuiControllerV2" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Transition.SpriteFadeTransition" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Transitions.ScreenFlashTransition" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UiSemanticGradientVariable" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UIWidgets.MegaLevelSliderWidget" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Utility.SimpleIncrementCountText" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Utility.TabScroller" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Vibration.HapticFeedbackGenerator" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.VisibilityController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Vista.PropDecalShadow" preserve="all" />
+    <type fullname="Niantic.Holoholo.Widget.ScrollerEvent" preserve="all" />
+    <type fullname="PokeballRenderController" preserve="all" />
+    <type fullname="PokemonEnvironmentCollisionEffectsController" preserve="all" />
+    <type fullname="PokemonInfoMegaEvolve" preserve="all" />
+    <type fullname="PokemonInfoPrimalRevert" preserve="all" />
+    <type fullname="ReflectionCameraPositionMatcher" preserve="all" />
+    <type fullname="ReflectionRTResolutionMatcher" preserve="all" />
+    <type fullname="ScaleToFitParent" preserve="all" />
+    <type fullname="SkewedImage" preserve="all" />
+    <type fullname="SpriteTransitionController" preserve="all" />
+    <type fullname="StationEffectManager" preserve="all" />
+    <type fullname="TopDownMapTileSettings" preserve="all" />
+    <type fullname="UIGradient" preserve="all" />
+    <type fullname="UIToggleGraphics" preserve="all" />
+    <type fullname="UncostumedFormOverrideData" preserve="all" />
+    <type fullname="UnityEngine.UI.AddressablesRawImage" preserve="all" />
+    <type fullname="WindParticleDrag" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CityConfig/CityAssets" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/DenseCoverConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/EncounterPropWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/LandCoverAssets" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/LandFormAssets" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/MoistureAssets" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EcosystemConfig/SpawnMapData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPropConfig/EncounterPropAssetConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPropConfig/EncounterPropSizePool" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.LandCoverConfig/LandCoverData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.MoistureConfig/MoistureData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.MoistureSpawnPool" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.ParkSceneData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.MapPlaceThemeConfig/MapPlaceThemeDecoration" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.WorldMapRendererMaterialsService/MaterialPerType" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.WorldMapRendererMaterialsService/ThemeDefinition" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.ParkScene/ParkMaterialSettings" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.ARPhoto.EncounterPokemonShadowSettings" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.ARPhoto.RealtimePokemonGroundProjection/AppearanceSettings" preserve="nothing" serialized="true" />
+    <type fullname="ReflectionRTResolutionMatcher/ReflectionResolutionScale" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PokemonCandySpritesService/CandyColor" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterDecorator/TimeOfDayMaterialConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterDecorator/TimeOfDayMaterialRefConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterDecorator/SeasonalParkFxConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpSummaryScreen/SummaryStatUiReferences" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.LevelUpV3GuiController/StatConfiguration" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.MapPalette" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.MapPaletteData/Gradient2D" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.MapPaletteData/PaletteTimeSlice" preserve="nothing" serialized="true" />
+    <type fullname="MapThemeMaterialData/TopDownMapMaterialOverride" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.MegaCandyBranchMaterial" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.MegaCandyMaterial" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.AnimatedMaterialParameters/ColorProperty" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.AnimatedMaterialParameters/FloatProperty" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Assets.Character.MaterialColorProperty" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Assets.Character.MaterialRendererBlock" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Items.ItemBase/AddressableReferencesPair" preserve="nothing" serialized="true" />
+    <type fullname="NaturalArtPokemonSequenceConfig/ActionPool" preserve="nothing" serialized="true" />
+    <type fullname="NaturalArtPokemonSequenceConfig/ActionType" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtPokemonBehavior/PokemonLookAtSetting" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtPokemonBehavior/SequenceConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtScene/CameraSettingPerNaturalArtGroupConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtScene/NaturalArtObjectOverride" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArt.NaturalArtScene/NaturalArtOverrideSettings" preserve="nothing" serialized="true" />
+    <type fullname="PokemonEnvironmentCollisionEffectsController/PokemonEnvironmentCollisionEffect" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.PokemonParticleSystem/SocketedChildSystem" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.PokemonPositionLerp/PokemonPositionControl" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.PokemonRotationLerp/PokemonRotationControl" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Settings.SettingsElement" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Settings.SettingsWidgetGroup" preserve="nothing" serialized="true" />
+    <type fullname="StationEffectManager/DoughModeFilter" preserve="nothing" serialized="true" />
+    <type fullname="StationEffectManager/VortexEffectCondition" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapColorProfile/ColorReplacement" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapColorProfile/MaterialTint" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapColorProfile/SurfaceColors" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapTile/ColorSettings" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.TopDownMapTile/DecorationSpawnSettings" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Battle.ArenaVFXData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Gym.GymBattleIntroGuiController/TeamData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.SpawnPool" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.UIWidgets.IconSliderWidget/IconColors" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.Conversations.ConversationLayoutGui/SpeakerSprite" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.Conversations.NpcConvoOverrideConfig/SpeakerOverrideSetting" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Gym.StadiumProps/TeamBannerSetting" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.RaidBoss.RaidBossConfig/IgnoreMaterialData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.RaidBoss.RaidBossConfig/PokemonOverrideValue" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.RaidBoss.RaidBossConfig/ShaderReplacementValue" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.AnimatedEncounterParkScene/ShaderColorReplacement" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.AnimatedEncounterParkScene/ShaderFloatReplacement" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.CoordinatedAttackChargeConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.FlashlightCurveConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.FlashlightCurveStep" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.FX.PokemonAttackFx/TransformTargetMatch" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Sleep.PokemonSleepCategory" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Sleep.PokemonSleepOffset" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.PokemonFilterService/UncostumedFormOverride" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Map.Skydome/PlanetData" preserve="nothing" serialized="true" />
+    <type fullname="CustomAttackAnimOverrideConfig/AttackRendererVisibilityConfig" preserve="nothing" serialized="true" />
+    <type fullname="CustomAttackAnimOverrideConfig/CounterAttackCameraPositionConfig" preserve="nothing" serialized="true" />
+    <type fullname="CustomAttackAnimOverrideConfig/CounterAttackCameraRotationDelayConfig" preserve="nothing" serialized="true" />
+    <type fullname="CustomAttackAnimOverrideConfig/OverrideConfig" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.ARStickerData" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.LocaleSticker" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.ArPhotoSocial.Placement.PokemonPhotoSpawnRule" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArtBatchTestConfiguration/NaturalArtBatchTestSceneSetup" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.NaturalArtBatchTestToolDebugGui/NaturalArtBatchTestPokemon" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-audio, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.Audio.Music" preserve="all" />
+    <type fullname="Niantic.Holoholo.Audio.PlaySFX" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonSoundConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Settings.SettingsGuiAudioSlider" preserve="all" />
+    <type fullname="Niantic.Holoholo.Audio.Music/AssetReference" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Audio.SoundFxService/SoundFx" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Audio.SfxRef" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-boot, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.Boot.BootErrorGuiController" preserve="all" />
+    <type fullname="Niantic.Holoholo.Boot.BootSequenceSplashView" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.I18nTextImageAsset" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.I18nTextImageAsset/LocaleToImageMapping" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.Avatar.AvatarModel" preserve="all" />
+    <type fullname="Niantic.Holoholo.Badges.BadgeAliasMapAsset" preserve="all" />
+    <type fullname="Niantic.Holoholo.Badges.DynamicEventBadgeSettingsAsset" preserve="all" />
+    <type fullname="Niantic.Holoholo.Boot.PgoFontsConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.DeviceSafeZone" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.GpuPanel" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.LetterSpacing" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoText" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Transition.SlideTransition" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UiColorVariable" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UiGradientVariable" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UiSemanticColorVariable" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.UIWidgets.HoloText" preserve="all" />
+    <type fullname="Niantic.Holoholo.Widget.ScrollRectEx" preserve="all" />
+    <type fullname="PokemonIconFormOverrideData" preserve="all" />
+    <type fullname="UnityEngine.UI.AddressablesImage" preserve="all" />
+    <type fullname="UnityEngine.UI.ResourceReferenceImage" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.Vibration.HapticFeedbackEffect" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.GpuPanel/Properties" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Badges.BadgeAliasEntry" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Badges.DynamicEventBadgeSettingsGroup" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.AssetReferenceTmpFontAsset" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoTextCustomOverrides" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoTextEllipsisSettings" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Widget.ScrollRectBase/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Boot.PgoFontsConfig/FontEntry" preserve="nothing" serialized="true" />
+    <type fullname="PokemonIconFormOverrideData/PokemonIconFormOverride" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-player-model, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.UI.PokedexV2.PokedexMultiFormButtonSetData" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PokedexV2.PokedexMultiFormButtonSet" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PokedexV2.PokedexMultiFormButtonSet/PokedexFormButtonSet" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-shared-types, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPaletteConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.FogConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.EncounterPaletteConfig/EncounterPaletteSetting" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Encounter.FogConfig/FogSetting" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.AssetRequests.Resources.ResourceReference" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.Pokestop.PokestopMaterialSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-ui, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.UI.ButtonReactiveFXController" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoButton" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonSizeConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonVariantConfig" preserve="all" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonBackgroundOverride" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonBorder" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonColorOverride" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonCustomOverrides" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.Holoholo.UI.PgoButtonText" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="holo-game-utils, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="OnVisibleCallback" preserve="all" />
+    <type fullname="RotateEuler" preserve="all" />
+  </assembly>
+  <assembly fullname="holo-game-vnext-battle, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="DodgeSwipeEffect" preserve="all" />
+    <type fullname="Niantic.Holoholo.Encounter.CombatVNextParkScene" preserve="all" />
+  </assembly>
+  <assembly fullname="Niantic.ClientAssets, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Holoholo.Arena.ArenaAssetShared" preserve="all" />
+    <type fullname="Niantic.Holoholo.Station.StationAssetShared" preserve="all" />
+  </assembly>
+  <assembly fullname="Niantic.NeutralAvatars, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.NeutralAvatars.ArticleBehaviour" preserve="all" />
+    <type fullname="Niantic.NeutralAvatars.Prop" preserve="all" />
+    <type fullname="Niantic.NeutralAvatars.TuckArticleBehaviour" preserve="all" />
+  </assembly>
+  <assembly fullname="Niantic.PokemonAssets, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.PokemonAssets.PokemonFootstepsEffectController" preserve="all" />
+    <type fullname="Niantic.PokemonAssets.PokemonFootstepsEffectController/JointNameEffect" preserve="nothing" serialized="true" />
+    <type fullname="Niantic.PokemonAssets.NaturalArtRoamingSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="TouchScript, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TouchScript.Gestures.TapGesture" preserve="all" />
+    <type fullname="TouchScript.Layers.UILayer" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReference" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceTexture2D" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceTexture" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceGameObject" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceSprite" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceT`1" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Volume" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VolumeProfile" preserve="all" />
+    <type fullname="UnityEngine.Rendering.BoolParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ClampedIntParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.ColorParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.MinFloatParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.TextureParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.Bloom" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.BloomFilterModeParameter" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rendering.Universal.DownscaleParameter" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.GlyphAnchorPoint" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkPositionAdjustment" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkToBaseAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Timeline, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Timeline.SignalReceiver" preserve="all" />
+    <type fullname="UnityEngine.Timeline.SignalReceiver/EventKeyValue" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Animation" preserve="all" />
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animations.LookAtConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animations.ParentConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animations.ScaleConstraint" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AnimatorOverrideController" preserve="all" />
+    <type fullname="UnityEngine.Avatar" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+    <type fullname="UnityEngine.AudioSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.CustomRenderTexture" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LODGroup" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.ReflectionProbe" preserve="all" />
+    <type fullname="UnityEngine.RenderTexture" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.ShaderVariantCollection" preserve="all" />
+    <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.TrailRenderer" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Playables.PlayableDirector" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemForceField" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+    <type fullname="UnityEngine.TextMesh" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventTrigger" preserve="all" />
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.Toggle" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/Entry" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/TriggerEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Toggle/ToggleEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/EndEditEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/SubmitEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="Zenject, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Zenject.ZenjectStateMachineBehaviourAutoInjecter" preserve="all" />
+  </assembly>
+  <assembly fullname="Zeppelin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Niantic.Zeppelin.UI.Transitions.AlphaFadeTransition" preserve="all" />
+    <type fullname="Niantic.Zeppelin.UI.Transitions.AnimatorTransition" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
